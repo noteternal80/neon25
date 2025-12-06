@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
+import {inter, lusitana } from '@/app/ui/fonts'
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-
+import "@/app/ui/global.css";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -25,7 +25,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${inter.className} ${lusitana.className} ${geistMono.variable} antialiased`}
       >
         {children}
       </body>
